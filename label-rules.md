@@ -1,0 +1,207 @@
+# txtrecord20261201 分類規則
+
+這份只記這批已經做過、而且筆數對得回來的規則。沒有補新類。時間是 2026-12-02（Asia/Taipei）。
+
+資料是 `txtfqdn_1.csv`、`txtfqdn_2.csv`、`txtfqdn_3.csv`。展開後 TXT 欄位 1,676,419。判斷前先做 `family_of` 的清理：去掉首尾空白，再去掉一層雙引號。這批 CSV 的每個 TXT 外面都多這一層匯出引號。下面的形狀和語法都看清理後的字串。一筆只進一個資料夾。已經進郵件驗證或亂碼用途標籤的，不再進後面的形狀。
+
+全部資料夾列數 1,676,419。
+
+## 1. 如何判斷
+
+形狀互斥，先命中的先拿走。順序是：
+
+1. 空白
+2. `spf2.0`
+3. `v=`
+4. 鍵=值
+5. 鍵:值
+6. 驗證前綴
+7. 轉址
+8. 網址
+9. email
+10. UUID
+11. 十六進位
+12. 主機名
+13. 句子
+14. 亂碼
+
+郵件驗證在這條形狀順序之前就先拿走。`family_of` 分成 SPF、DKIM、DMARC、OWNERSHIP 的，歸郵件驗證，不再進 `v=` 或其他形狀。
+
+### 郵件驗證　1,251,279
+
+清理後：
+
+- SPF：以 `v=spf1` 開頭，後面是結尾、空白或分號。956,823。
+- DKIM：以 `v=dkim1` 開頭，後面同樣是結尾、空白或分號。9,090。
+- DMARC：以 `v=dmarc1` 開頭，後面同樣是結尾、空白或分號。5,013。
+- OWNERSHIP：以這些前綴之一開頭：`google-site-verification=`、`ms=`、`apple-domain-verification=`、`facebook-domain-verification=`、`atlassian-domain-verification=`、`keybase-site-verification=`。280,353。
+
+其餘是 `OTHER_UNREVIEWED`，改走形狀。
+
+### 空白　24,589
+
+清理後是空字串。系項是空白，不是未分。
+
+### SPF2　1,575
+
+以 `spf2.0` 開頭。這批沒有再分系。1,575 筆放在 `未知/SPF2`，不和 SPF 合併。
+
+### v=　4,160
+
+以 `v=` 開頭，而且不是上面的 SPF、DKIM、DMARC。這批沒有再分系。4,160 筆放在 `未知/v=`。`v=verifydomain` 留在這裡，沒有拆出去。
+
+### 鍵=值　100,647
+
+含有 `=`，不是 `http://` 或 `https://` 開頭，而且等號左邊是識別字。識別字以字母或底線開頭，只含字母、數字、`.`、`_`、`-`，裡面有字母，長度不超過 80；長過 24 必須含 `-` 或 `_`。
+
+確定是網站或網域驗證、而且鍵名整段相等、沒有多餘引號或空白的，系項是網站驗證，55,252。鍵是：
+
+- `yahoo-verification-key`
+- `_globalsign-domain-verification`
+- `globalsign-domain-verification`
+- `zoho-verification`
+- `dan-ownership-verification`
+- `stripe-verification`
+- `adobe-idp-site-verification`
+- `openai-domain-verification`
+- `klaviyo-site-verification`
+- `protonmail-verification`
+- `google-gws-recovery-domain-verification`
+- `pinterest-site-verification`
+- `knowbe4-site-verification`
+- `sophos-domain-verification`
+- `mailerlite-domain-verification`
+- `hosting-site`
+- `ms-domain-verification`
+- `replit-verify`
+- `canva-domain-verify`
+
+同一個鍵，但多了引號、空白、大小寫或填白對不上，或鍵名黏了別的字，不升成網站驗證，改放類網站驗證，119。另一個廠商的鍵只是字尾碰巧相同（例如 `zenqms-domain-verification`）不升成網站驗證。
+
+下面這些鍵名本身沒有被當成網站驗證，系項就用鍵名，仍放在鍵=值：`heritage`、`docusign`、`bio`、`mscid`、`apple-domain`、`csa-certified-host`、`forward-email`、`pod`、`asv`、`firebase`。其餘沒有具體系項的 33,050 筆放在 `未知/鍵=值`。
+
+### 鍵:值　22,135
+
+含有 `:`，不是網址開頭，冒號左邊是識別字，而且鍵裡沒有空白。已點名的鍵各成一系：`yandex-verification`、`brevo-code`、`mailru-verification`、`eset-oui`、`amazonses`、`sendinblue-code`、`mailru-domain`、`include`、`mailru`、`google-site-verification`、`ip4`。這裡的 `google-site-verification` 是冒號，156 筆，和驗證前綴那 7 筆連字號、也和郵件驗證的等號，不是同一批。沒點名的 1,206 筆放在 `未知/鍵:值`。
+
+### 驗證前綴　15,157
+
+含有 `-verification-`，而且沒有 `=`、沒有 `:`。已點名的前綴：`afternic-verification-` 系項 Afternic，14,346；`zone-ownership-verification-` 238；`vmware-cloud-verification-` 150；`google-site-verification-` 7。其餘 416 筆放在 `未知/驗證前綴`。
+
+### 轉址提示　1,725
+
+第一個 `|` 的右邊以 `http://` 或 `https://` 開頭，才進這個大項。
+
+- 左邊是 `redirect` 或一到三位數，而且左右都沒有引號：轉址提示，1,328。
+- 左邊不是這種狀態碼：397，放在 `未知/轉址提示`。這批沒有「左邊是狀態碼但語法不合規」的列，所以類轉址提示在轉址這個形狀裡是 0，沒有建資料夾。
+
+沒寫協定、右邊是 `www.` 的 `代碼|網址` 不在這裡，在亂碼的類轉址提示。
+
+### 網址　104
+
+整段是 `http://` 或 `https://` 開頭的網址。104 筆放在 `未知/網址`。
+
+### email　65
+
+整段是一個 email，中間沒有空白。65 筆放在 `未知/email`。
+
+### UUID　5,828
+
+整段是 `8-4-4-4-12` 的十六進位 UUID。5,828 筆放在 `未知/UUID`。不併進十六進位。
+
+### 十六進位　38,394
+
+整段只含 `0-9a-fA-F`，至少 16 碼，而且還沒被前面的形狀拿走。只拆四條已經確定的權杖。比對不折大小寫；大小寫不同、長度差 1、或只撞前綴的不進這四條。
+
+- 長度 40 的小寫十六進位，結尾是 `1ed6`：四十碼字尾1ed6權杖，26,475。
+- 整筆等於上一批「單一四十碼權杖」裡那四個完整值。各只有一個字串，字首字尾是 `8d3b`/`4112`、`09ee`/`a40d`、`934c`/`a885`、`37a4`/`d4c3`。不用前綴硬套。單一四十碼權杖，497。
+- 整筆等於上一批「三十二碼單一權杖」那一個值，字首字尾是 `d7fc`/`872b`。三十二碼單一權杖，28。
+- 長度 42 的小寫十六進位，開頭是 `0ed1`：四十二碼0ed1前綴權杖，980。
+
+其餘 10,414 筆放在 `未知/十六進位`。26,475 + 497 + 28 + 980 + 10,414 = 38,394。
+
+### 主機名　44,633
+
+沒有空白、沒有底線，至少一個點，尾段是字母。已點名的後兩段：`.cloudfront.net` 系項 CloudFront，22,484；`.onmicrosoft.com` 18,477；`.rediredge.com` 1,007；`.azurewebsites.net` 831；`.webflow.com` 329。其餘 1,505 筆放在 `未知/主機名`。
+
+### 句子　27,480
+
+有空白、至少三個詞、至少八個字母。這批注入是 0，沒有建注入系項。其餘互斥：
+
+- 整句就是 `research on open dns resolvers`：研究掃描廣告，13,158。
+- 含 `$Id`：RCS，8,668。
+- `dig TXT`、`nslookup`、`sudo` / `curl` / `wget` / `chmod` / `powershell`、SQL 的 `drop table` / `insert into` / `delete from`，或 `please remove … hsts preload`、`please add … google ads`：自然語言，5。
+- `te koop`、`for sale`、`buy this domain`、`domain name for sale`：買賣，61。
+- 驗證說明用字（adding the txt record、instructions for your domain host、domain control、dcv、domain verification email、domain approval email、apple verification）：驗證說明，17。
+- `point of contact`、`please contact`、`contact us`、`contact:`，而且沒有 expired、suspended、banned：聯絡，44。
+- 其餘 5,527 筆沒有具體系項，放在 `未知/句子`。
+
+13,158 + 8,668 + 5,527 + 61 + 44 + 17 + 5 = 27,480。
+
+### 亂碼　138,648
+
+形狀順序最後剩下的。只標值本身寫得出用途、而且語法對得上的固定值和廠商前綴。沒說死的 122,841 筆放在 `未知/亂碼`，不留在亂碼底下。不把 `ca3-`、`ppe-`、`sfmc`、`maltywls`、JWT、年份 64 碼、底線長度 32、高熵單值、小寫英數 26 或 32、8 碼十六進位、88 碼 base64、含空白、單一字元、純數字、`l|fr`、`wildcard-placeholder`、`elitedomains`、`shopify` 另立系項。
+
+固定值，清理後整筆相等：
+
+- `3|welcome`：7,948。
+- `expired`：466。
+- `p|https`：176。
+
+廠商前綴，合格才用原標籤，語法不合規才用類標籤：
+
+- Zoom 合格是 `zoom_verify_` 再接 22 碼 `[a-z0-9_-]`，總長 34。這批合格 0。前綴是 `ZOOM_verify_` 或長度不對的是類Zoom，1,488。
+- Ahrefs 合格是 `ahrefs-site-verification_` 再接 64 碼小寫十六進位，總長 89。Ahrefs 站點驗證 1,177。長度不是 89 的是類Ahrefs，2。
+- Mandrill 合格是 `mandrill_verify.` 再接 22 碼 `[a-z0-9_-]`，總長 38。這批合格 0。前綴對但有大寫、長度不對、或前綴不對的是類Mandrill，734。
+- 1Password 合格是 `1password-site-verification=` 再接 26 碼 `[a-z0-9]`，總長 54。1Password 站點驗證 1。長度與前綴對、但後 26 碼有大寫的是類1Password，441。
+
+`代碼|網址`：左邊是一到三位數，右邊是沒有協定的 `www.`。不能升成轉址提示。類轉址提示，3,374。
+
+7,948 + 466 + 176 + 1,177 + 2 + 1,488 + 734 + 1 + 441 + 3,374 + 122,841 = 138,648。
+
+### 類標籤
+
+只有語法不合規才用類，不拿來收沒說死的形狀。這批實際有筆數的是：
+
+- 類轉址提示：3,374，在亂碼。轉址提示底下的類轉址提示是 0。
+- 類Zoom：1,488。
+- 類Mandrill：734。
+- 類1Password：441。
+- 類Ahrefs：2。
+- 類網站驗證：119，在鍵=值。
+
+## 2. 標記後怎麼放
+
+根目錄：
+
+`/store/txtrecord-final-class/txtrecord20261201/by-group/`
+
+路徑是 `大項/系項/labels.tsv`。一個系項一個資料夾，一個 `labels.tsv`，這批沒有再切 part。`final_label` 寫「大項/系項」，和資料夾同一串字。
+
+欄位依序是：
+
+`source_file`、`line_no`、`field_index`、`hostname`、`final_label`、`txt`
+
+`line_no` 是 CSV 的檔案列號，表頭是第 1 列。`field_index` 是該列 TXT 陣列裡的位置，從 0 起。
+
+一筆只進一個資料夾。系項名直接用標籤。確定的空白是 `空白/空白`，不放未分。
+
+沒有具體系項的不留在原大項，改放大項「未知」，系項用原來的大項名，`final_label` 是「未知/系項」。這批是 187,088 筆：
+
+| 路徑 | 筆數 |
+| --- | ---: |
+| `未知/亂碼` | 122,841 |
+| `未知/鍵=值` | 33,050 |
+| `未知/十六進位` | 10,414 |
+| `未知/UUID` | 5,828 |
+| `未知/句子` | 5,527 |
+| `未知/v=` | 4,160 |
+| `未知/SPF2` | 1,575 |
+| `未知/主機名` | 1,505 |
+| `未知/鍵:值` | 1,206 |
+| `未知/驗證前綴` | 416 |
+| `未知/轉址提示` | 397 |
+| `未知/網址` | 104 |
+| `未知/email` | 65 |
+
+已有具體系項的留在原大項，例如 `空白/空白`、`鍵=值/網站驗證`、十六進位的四條權杖，以及句子裡的研究掃描廣告、RCS、買賣、聯絡、驗證說明、自然語言。

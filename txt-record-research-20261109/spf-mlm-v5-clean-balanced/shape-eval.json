@@ -1,0 +1,152 @@
+{
+  "new_shape": {
+    "correct": 4354,
+    "count": 7586,
+    "accuracy": 0.5739520168731874
+  },
+  "token:a": {
+    "correct": 405,
+    "count": 499,
+    "accuracy": 0.811623246492986
+  },
+  "cohort:terminal:~all": {
+    "correct": 3359,
+    "count": 5484,
+    "accuracy": 0.612509117432531
+  },
+  "context:core_ge_2": {
+    "correct": 4354,
+    "count": 7188,
+    "accuracy": 0.605731775180857
+  },
+  "token:+a:<domain>": {
+    "correct": 977,
+    "count": 1505,
+    "accuracy": 0.6491694352159468
+  },
+  "token:redirect=<domain>": {
+    "correct": 0,
+    "count": 365,
+    "accuracy": 0.0
+  },
+  "cohort:redirect": {
+    "correct": 18,
+    "count": 389,
+    "accuracy": 0.04627249357326478
+  },
+  "cohort:terminal:none": {
+    "correct": 23,
+    "count": 409,
+    "accuracy": 0.05623471882640587
+  },
+  "context:core_lt_2": {
+    "correct": 0,
+    "count": 398,
+    "accuracy": 0.0
+  },
+  "token:mx": {
+    "correct": 343,
+    "count": 502,
+    "accuracy": 0.6832669322709163
+  },
+  "cohort:terminal:-all": {
+    "correct": 857,
+    "count": 1482,
+    "accuracy": 0.578272604588394
+  },
+  "token:include:<domain>": {
+    "correct": 418,
+    "count": 1226,
+    "accuracy": 0.34094616639477976
+  },
+  "token:+a": {
+    "correct": 484,
+    "count": 526,
+    "accuracy": 0.9201520912547528
+  },
+  "token:+mx": {
+    "correct": 390,
+    "count": 726,
+    "accuracy": 0.5371900826446281
+  },
+  "token:a:<domain>": {
+    "correct": 29,
+    "count": 167,
+    "accuracy": 0.17365269461077845
+  },
+  "token:+ip4:<ip>": {
+    "correct": 394,
+    "count": 479,
+    "accuracy": 0.8225469728601252
+  },
+  "token:ip4:<ip>": {
+    "correct": 885,
+    "count": 1348,
+    "accuracy": 0.6565281899109793
+  },
+  "token:+include:<domain>": {
+    "correct": 27,
+    "count": 140,
+    "accuracy": 0.19285714285714287
+  },
+  "cohort:terminal:?all": {
+    "correct": 111,
+    "count": 205,
+    "accuracy": 0.5414634146341464
+  },
+  "cohort:ip6": {
+    "correct": 163,
+    "count": 251,
+    "accuracy": 0.649402390438247
+  },
+  "token:mx:<domain>": {
+    "correct": 2,
+    "count": 47,
+    "accuracy": 0.0425531914893617
+  },
+  "token:ptr": {
+    "correct": 0,
+    "count": 11,
+    "accuracy": 0.0
+  },
+  "token:ip6:<ip>": {
+    "correct": 0,
+    "count": 39,
+    "accuracy": 0.0
+  },
+  "cohort:terminal:all": {
+    "correct": 4,
+    "count": 5,
+    "accuracy": 0.8
+  },
+  "token:+mx:<domain>": {
+    "correct": 0,
+    "count": 2,
+    "accuracy": 0.0
+  },
+  "token:+ip6:<ip>": {
+    "correct": 0,
+    "count": 1,
+    "accuracy": 0.0
+  },
+  "token:+a:<domain>/<cidr>": {
+    "correct": 0,
+    "count": 1,
+    "accuracy": 0.0
+  },
+  "cohort:terminal:+all": {
+    "correct": 0,
+    "count": 1,
+    "accuracy": 0.0
+  },
+  "token:ptr:<domain>": {
+    "correct": 0,
+    "count": 1,
+    "accuracy": 0.0
+  },
+  "token:a:<domain>/<cidr>": {
+    "correct": 0,
+    "count": 1,
+    "accuracy": 0.0
+  }
+}

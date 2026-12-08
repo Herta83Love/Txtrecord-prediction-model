@@ -1,0 +1,348 @@
+{
+  "by_reason": {
+    "mechanism_domain": {
+      "false_accepts": 4,
+      "count": 11
+    },
+    "unknown_or_malformed_term": {
+      "false_accepts": 41,
+      "count": 46
+    },
+    "ip_network": {
+      "false_accepts": 4,
+      "count": 9
+    },
+    "repeated_version": {
+      "false_accepts": 2,
+      "count": 6
+    },
+    "modifier_domain": {
+      "false_accepts": 1,
+      "count": 1
+    },
+    "a_mx_domain": {
+      "false_accepts": 1,
+      "count": 2
+    }
+  },
+  "misses": [
+    {
+      "domain": "jerryhuntsupercenterofsalisbury.com",
+      "reason": "mechanism_domain",
+      "score": 0.9998676776885986,
+      "txt": "v=spf1 a mx include:motosnap.com, include:sendgrid.net -all"
+    },
+    {
+      "domain": "glenview.life",
+      "reason": "mechanism_domain",
+      "score": 0.5367925763130188,
+      "txt": "v=spf1 include:secureserver.net- all"
+    },
+    {
+      "domain": "hclteche.com",
+      "reason": "mechanism_domain",
+      "score": 0.9995868802070618,
+      "txt": "v=spf1 include:_spf.google.com; include:_spf.mx.cloudflare.net ~all"
+    },
+    {
+      "domain": "vendasimples.co",
+      "reason": "mechanism_domain",
+      "score": 0.9928759336471558,
+      "txt": "v=spf1 include:_https://www.google.com/url?sa=e&source=gmail&q=spf.google.com ~all"
+    },
+    {
+      "domain": "tawas.com",
+      "reason": "unknown_or_malformed_term",
+      "score": 0.9998712539672852,
+      "txt": "v=spf1 +a +mx _spf.google.com ~all"
+    },
+    {
+      "domain": "zensport.co",
+      "reason": "unknown_or_malformed_term",
+      "score": 0.9997301697731018,
+      "txt": "v=spf1 mx ip4:107.180.26.76 include: mktomail.com ~all"
+    },
+    {
+      "domain": "ivac.es",
+      "reason": "unknown_or_malformed_term",
+      "score": 0.9594156742095947,
+      "txt": "v=spf1  +a  +mx  +ip4:5.196.176.34  +clude:ivac.ip-zone.com  +clude:spf.protection.outlook.com  -all"
+    },
+    {
+      "domain": "honareseda.com",
+      "reason": "unknown_or_malformed_term",
+      "score": 0.9989509582519531,
+      "txt": "v=spf1 ip4:185.18.213.22 ip4:46.245.76.7 ip4:79.175.190.19 ip4:100.64.232.97 ip4:100.64.232.30 ip4: 88.135.68.97 +a +mx ~all"
+    },
+    {
+      "domain": "safariplus.co.in",
+      "reason": "unknown_or_malformed_term",
+      "score": 0.999606192111969,
+      "txt": "v=spf1 ip4:178.32.83.54 include:zoho.com ~al"
+    },
+    {
+      "domain": "liliadenterprise.com",
+      "reason": "unknown_or_malformed_term",
+      "score": 0.9996029734611511,
+      "txt": "v=spf1 include :_ spf.google.com ~all"
+    },
+    {
+      "domain": "emilygardemnutrition.com.au",
+      "reason": "unknown_or_malformed_term",
+      "score": 0.9302991628646851,
+      "txt": "v=spf1 include:_spf.mlsend.com +mx +a +ip4:116.90.54.6 +include:spf.mailcluster.com.au +v=spf1 include:_spf.google.com ~all"
+    },
+    {
+      "domain": "burger.jp",
+      "reason": "unknown_or_malformed_term",
+      "score": 0.9948943853378296,
+      "txt": "v=spf1 +ip4: 133.242.146.14 +ip6: +ip4:133.242.146.14 +ip6:2401:2500:102:1206:133:242:146:14 ~all"
+    },
+    {
+      "domain": "hertzriken.com",
+      "reason": "unknown_or_malformed_term",
+      "score": 0.9992350339889526,
+      "txt": "v=spf1 inlcude:zoho.com include:zohomail.com ~all"
+    },
+    {
+      "domain": "sarahleppardcounselling.com",
+      "reason": "unknown_or_malformed_term",
+      "score": 0.9164944887161255,
+      "txt": "v=spf1 mx  a  ip4:157.90.122.188 include:email1.webhealer.net include spf.antispamcloud.com -all"
+    },
+    {
+      "domain": "web-it.ru",
+      "reason": "unknown_or_malformed_term",
+      "score": 0.9995288848876953,
+      "txt": "v=spf1 a mx ip:92.242.45.124 ip4:82.196.7.203 ip4:95.213.200.100 ip4:95.181.171.219 ip4:185.12.124.62 ip4:185.12.124.25 include:_spf.yandex.net ~all"
+    },
+    {
+      "domain": "buyclay.uk",
+      "reason": "unknown_or_malformed_term",
+      "score": 0.7973534464836121,
+      "txt": "v=spf1 a:spf.buyclay.uk include:enablemail.hostingsystems.co.uk include:linux1.enable.hosting ip4: 93.159.202.8 ip4:93.159.201.142 ~all"
+    },
+    {
+      "domain": "alliedcareproducts.in",
+      "reason": "unknown_or_malformed_term",
+      "score": 0.9988062381744385,
+      "txt": "v=spf1 a mx ptr include:secureserver.net include:_spf.google.com ~allv=spf1 include:spf.protection.outlook.com include:_spf.google.com -all"
+    },
+    {
+      "domain": "labservicesindia.com",
+      "reason": "unknown_or_malformed_term",
+      "score": 0.899395227432251,
+      "txt": "v=spf1 +ip4:204.11.58.39 +redirect:_spf.mailhostbox.com"
+    },
+    {
+      "domain": "labservicesindia.com",
+      "reason": "unknown_or_malformed_term",
+      "score": 0.9897257685661316,
+      "txt": "v=spf1 +ip4:192.145.232.116 +ip4:204.11.58.39 +undefined"
+    },
+    {
+      "domain": "wetsinata.top",
+      "reason": "unknown_or_malformed_term",
+      "score": 0.9985962510108948,
+      "txt": "v=spf1 ip4:91.228.68.77 include:_spf.google.com ~all."
+    },
+    {
+      "domain": "tomnottarchitect.com",
+      "reason": "unknown_or_malformed_term",
+      "score": 0.9913542866706848,
+      "txt": "v=spf1 ip4:65.181.111.238 :65.181.111.238 +a +mx +ip4:65.181.111.238 ~all"
+    },
+    {
+      "domain": "offshore-financingservices.com",
+      "reason": "unknown_or_malformed_term",
+      "score": 0.9987359642982483,
+      "txt": "v=spf1 include:spf.privateemail.com ~al"
+    },
+    {
+      "domain": "kbtex.net",
+      "reason": "unknown_or_malformed_term",
+      "score": 0.9687570929527283,
+      "txt": "v=spf1 include:spf.mxhichina.com -"
+    },
+    {
+      "domain": "moviesflix2.com",
+      "reason": "unknown_or_malformed_term",
+      "score": 0.996376097202301,
+      "txt": "v=spf1 a mx ip4:192.142.18.206 ;"
+    },
+    {
+      "domain": "utdevices.com",
+      "reason": "unknown_or_malformed_term",
+      "score": 0.9906002283096313,
+      "txt": "v=spf1 a mx ptr include:spf.mandrillapp.com include:_spf.salesforce.com include:spf.protection.outlook.com include:spf.constantcontact.com include:spf.ess.barracudanetworks.com -all10"
+    },
+    {
+      "domain": "dijkmanboekhouding.nl",
+      "reason": "unknown_or_malformed_term",
+      "score": 0.9997820258140564,
+      "txt": "v=spf1 include:spf.dds.nl ~al"
+    },
+    {
+      "domain": "samsa.org.au",
+      "reason": "unknown_or_malformed_term",
+      "score": 0.9997368454933167,
+      "txt": "v=spf1 mx a ip4: 202.124.241.196 ~all"
+    },
+    {
+      "domain": "powersteamcentury21.com",
+      "reason": "unknown_or_malformed_term",
+      "score": 0.9986536502838135,
+      "txt": "v=spf1 include:sendgrid.net ip4:198.202.27.0/24 aal"
+    },
+    {
+      "domain": "vrla.co.nz",
+      "reason": "unknown_or_malformed_term",
+      "score": 0.9996776580810547,
+      "txt": "v=spf1 mx ip4: 121.99.242.75 ip4: 121.99.242.32 include:spf.protection.outlook.com -all"
+    },
+    {
+      "domain": "entreposagesansfrontiere.com",
+      "reason": "unknown_or_malformed_term",
+      "score": 0.9993190765380859,
+      "txt": "v=spf1 include:spf.protection.outlook.com include:zohomail.com include:sender.zohosubscriptions.com sender.zohobooks.com ~all"
+    },
+    {
+      "domain": "whatworkscities.org",
+      "reason": "unknown_or_malformed_term",
+      "score": 0.9883253574371338,
+      "txt": "v=spf1 - all"
+    },
+    {
+      "domain": "berkeleycontracting.ca",
+      "reason": "unknown_or_malformed_term",
+      "score": 0.7642930150032043,
+      "txt": "v=spf1 include:_spf-us.ionos.com ~all ttl: 3600"
+    },
+    {
+      "domain": "directoverzicht.nl",
+      "reason": "unknown_or_malformed_term",
+      "score": 0.9997335076332092,
+      "txt": "v=spf1 a mx ip4:87.236.102.69 ip6: -all"
+    },
+    {
+      "domain": "vastchina.com.cn",
+      "reason": "unknown_or_malformed_term",
+      "score": 0.9982031583786011,
+      "txt": "v=spf1 180.108.227.181  a:vastchina.com.cn ~all"
+    },
+    {
+      "domain": "fotograf-holzkirchen.de",
+      "reason": "unknown_or_malformed_term",
+      "score": 0.8523016571998596,
+      "txt": "v=spf1 a ipv4:85.236.44.68 ipv6:2001:4178:6:1141:85:236:44:68 mx -all"
+    },
+    {
+      "domain": "dublinemergencymanagement.com",
+      "reason": "unknown_or_malformed_term",
+      "score": 0.9980753660202026,
+      "txt": "v=spf1 172.237.137.122 ip6:2600:3c06::f03c:95ff:fe32:0ad2 -all"
+    },
+    {
+      "domain": "sgsaguenay.ca",
+      "reason": "unknown_or_malformed_term",
+      "score": 0.9981999397277832,
+      "txt": "v=spf1 +a +mx +ip4:54.39.100.142 spf1 +include:mxlogin.com +include:spf.web-dns1.com +ip4:192.99.195.0 +ip4:149.56.21.3 +include:web-dns1.com ~all"
+    },
+    {
+      "domain": "netertiaconsulting.com",
+      "reason": "unknown_or_malformed_term",
+      "score": 0.9883953332901001,
+      "txt": "v=spf1 a:relay.dynu.com ~all include: dynu.com"
+    },
+    {
+      "domain": "5ufn.com",
+      "reason": "unknown_or_malformed_term",
+      "score": 0.997683048248291,
+      "txt": "v=spf1  ip4:106.187.102.92 ip4:45.64.110.0/24 ip4:116.211.10.55/32 ip4:23.236.115.202  ip4:45.33.14.216  ip4:172.105.198.191 ip4:139.162.126.139  ip4:116.211.58.0/24 ip4:123.249.80.0/24 ip4:51.81.1.192/26 51.81.15.0/24 include:spf.mail.qq.com ~all"
+    },
+    {
+      "domain": "gardademokrasi.com",
+      "reason": "unknown_or_malformed_term",
+      "score": 0.9998496770858765,
+      "txt": "v=spf1 +mx +a +ip4=103.58.102.46 include:_spf.smtp-swh.biznetgio.com ~all"
+    },
+    {
+      "domain": "notariuslavrova.ru",
+      "reason": "unknown_or_malformed_term",
+      "score": 0.9704811573028564,
+      "txt": "v=spf1 redirect:_spf.nottech.ru"
+    },
+    {
+      "domain": "travelsititur.ru",
+      "reason": "unknown_or_malformed_term",
+      "score": 0.9986114501953125,
+      "txt": "v=spf1 31.129.50.170 a mx ~all"
+    },
+    {
+      "domain": "haberajansi.com.tr",
+      "reason": "unknown_or_malformed_term",
+      "score": 0.9998719692230225,
+      "txt": "v=spf1 a mx ip:94.130.17.52 ~all"
+    },
+    {
+      "domain": "akingumpsolutions.net",
+      "reason": "unknown_or_malformed_term",
+      "score": 0.9863154292106628,
+      "txt": "v=spf1 -all10"
+    },
+    {
+      "domain": "lorenz.it",
+      "reason": "unknown_or_malformed_term",
+      "score": 0.9998527765274048,
+      "txt": "v=spf1 +a +mx include:relay.vhostingcloud.com ~al"
+    },
+    {
+      "domain": "cooroypestcontrol.com",
+      "reason": "ip_network",
+      "score": 0.9963216781616211,
+      "txt": "v=spf1 ip4:116.90.54.8 +a +mx +ip4:182.16.0.158.223 +include:spf.protection.outlook.com -all"
+    },
+    {
+      "domain": "nagelstudio-sija.nl",
+      "reason": "ip_network",
+      "score": 0.9868566393852234,
+      "txt": "v=spf1 ip4:149.2100.175.179 ip4:88.198.205.237 ip4:45.82.189.110 ip6:2a01:7c8:aab5:29c:5054:ff:feb8:b6d7/64 ip6:2a01:4f8:c0c:b95b::/64 ~all"
+    },
+    {
+      "domain": "warrandytemtb.com.au",
+      "reason": "ip_network",
+      "score": 0.999481737613678,
+      "txt": "v=spf1 +ip4:66.102.132.230 +ip4:69.90.66.130 +ip4:69.172.239.140 +ip4:192.254.116.5 +include:sendgrid.net +ip4:192.252.156.344 -a +mx +include:spf.servername.online ~all"
+    },
+    {
+      "domain": "azino777-25-83.ru",
+      "reason": "ip_network",
+      "score": 0.9998606443405151,
+      "txt": "v=spf1 +a +mx +ip4:azino777-25-83.ru ~all"
+    },
+    {
+      "domain": "fsv-zwickau.com",
+      "reason": "repeated_version",
+      "score": 0.9912834167480469,
+      "txt": "v=spf1 mx a id v=spf1 ip4:3.123.94.133 ip4:35.158.225.191 ip4:51.250.124.67 ip4:51.250.52.197 ~all"
+    },
+    {
+      "domain": "olivelemon.com",
+      "reason": "repeated_version",
+      "score": 0.7943535447120667,
+      "txt": "v=spf1 v=spf1 mx a include:spf.active-ns.com ~all"
+    },
+    {
+      "domain": "pharmed.asia",
+      "reason": "modifier_domain",
+      "score": 0.9986819624900818,
+      "txt": "v=spf1 redirect=_spf. mail.ru"
+    },
+    {
+      "domain": "soloto.com",
+      "reason": "a_mx_domain",
+      "score": 0.9951262474060059,
+      "txt": "v=spf1 mx a:webmail ip4:103.112.152.29 ~all"
+    }
+  ]
+}

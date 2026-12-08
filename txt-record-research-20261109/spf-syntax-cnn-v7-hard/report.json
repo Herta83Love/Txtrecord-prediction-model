@@ -1,0 +1,151 @@
+{
+  "source_sha256": "614940bae43de7520f5d7c8490d15594d1267d7308e3905b0061d0f81fdd9678",
+  "device": "cuda",
+  "parameters": 72033,
+  "rows": {
+    "train": 99112,
+    "valid": 11915,
+    "test": 11972
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train": {
+        "loss": 0.20616907546497282,
+        "accuracy_at_0_5": 0.9114133505529098,
+        "rows": 99112
+      },
+      "valid": {
+        "loss": 0.10411157443312608,
+        "accuracy_at_0_5": 0.9722198908938313,
+        "rows": 11915
+      }
+    },
+    {
+      "epoch": 2,
+      "train": {
+        "loss": 0.03870189821099227,
+        "accuracy_at_0_5": 0.9881951731374606,
+        "rows": 99112
+      },
+      "valid": {
+        "loss": 0.04395589020177081,
+        "accuracy_at_0_5": 0.9848929920268569,
+        "rows": 11915
+      }
+    },
+    {
+      "epoch": 3,
+      "train": {
+        "loss": 0.011786247140303425,
+        "accuracy_at_0_5": 0.9965493583017193,
+        "rows": 99112
+      },
+      "valid": {
+        "loss": 0.0261576513920527,
+        "accuracy_at_0_5": 0.9931179185900126,
+        "rows": 11915
+      }
+    }
+  ],
+  "hard_negatives": true,
+  "hard_negative_split": {
+    "train|mechanism_domain": 84,
+    "valid|mechanism_domain": 11,
+    "test|mechanism_domain": 11,
+    "train|unknown_or_malformed_term": 365,
+    "valid|unknown_or_malformed_term": 46,
+    "test|unknown_or_malformed_term": 46,
+    "train|ip_network": 72,
+    "valid|ip_network": 9,
+    "test|ip_network": 9,
+    "train|repeated_version": 45,
+    "valid|repeated_version": 6,
+    "test|repeated_version": 6,
+    "train|modifier_domain": 2,
+    "test|modifier_domain": 1,
+    "train|a_mx_domain": 12,
+    "valid|a_mx_domain": 1,
+    "test|a_mx_domain": 2
+  },
+  "test_by_group": {
+    "standard": {
+      "count": 5974,
+      "mean_score": 0.9878496746326056,
+      "median_score": 0.9981824159622192,
+      "predicted_plausible_at_0_5": 5947,
+      "predicted_plausible_rate": 0.9954804151322397
+    },
+    "synthetic:invalid_macro": {
+      "count": 1017,
+      "mean_score": 4.827828064650438e-06,
+      "median_score": 3.620980635332671e-07,
+      "predicted_plausible_at_0_5": 0,
+      "predicted_plausible_rate": 0.0
+    },
+    "synthetic:repeated_version": {
+      "count": 1016,
+      "mean_score": 2.825069994657937e-12,
+      "median_score": 4.458802080774726e-16,
+      "predicted_plausible_at_0_5": 0,
+      "predicted_plausible_rate": 0.0
+    },
+    "synthetic:invalid_ip": {
+      "count": 962,
+      "mean_score": 3.084371024821528e-05,
+      "median_score": 9.140514833916313e-08,
+      "predicted_plausible_at_0_5": 0,
+      "predicted_plausible_rate": 0.0
+    },
+    "synthetic:merged_terms": {
+      "count": 919,
+      "mean_score": 0.010417751301062006,
+      "median_score": 1.4679467312816996e-06,
+      "predicted_plausible_at_0_5": 9,
+      "predicted_plausible_rate": 0.009793253536452665
+    },
+    "synthetic:wrong_version": {
+      "count": 1079,
+      "mean_score": 3.351796712249238e-05,
+      "median_score": 4.247860033501638e-06,
+      "predicted_plausible_at_0_5": 0,
+      "predicted_plausible_rate": 0.0
+    },
+    "synthetic:unknown_term": {
+      "count": 993,
+      "mean_score": 1.492779226660013e-12,
+      "median_score": 1.442301894549511e-17,
+      "predicted_plausible_at_0_5": 0,
+      "predicted_plausible_rate": 0.0
+    },
+    "macro": {
+      "count": 12,
+      "mean_score": 0.9129267682631811,
+      "median_score": 0.9933552742004395,
+      "predicted_plausible_at_0_5": 11,
+      "predicted_plausible_rate": 0.9166666666666666
+    },
+    "observed:SYNTAX_INVALID_HELDOUT": {
+      "count": 75,
+      "mean_score": 0.11661127952853226,
+      "median_score": 0.00021356558136176318,
+      "predicted_plausible_at_0_5": 8,
+      "predicted_plausible_rate": 0.10666666666666667
+    },
+    "observed:SOURCE_MIXED": {
+      "count": 438,
+      "mean_score": 0.19165516185279183,
+      "median_score": 0.003079546382650733,
+      "predicted_plausible_at_0_5": 82,
+      "predicted_plausible_rate": 0.1872146118721461
+    },
+    "observed:GRAMMAR_VALID_EXTENDED": {
+      "count": 26,
+      "mean_score": 0.34572991596667496,
+      "median_score": 0.019421519711613655,
+      "predicted_plausible_at_0_5": 8,
+      "predicted_plausible_rate": 0.3076923076923077
+    }
+  },
+  "scope": "SPF syntax-shape plausibility from raw text; synthetic training negatives. No domain benign/malicious labels."
+}

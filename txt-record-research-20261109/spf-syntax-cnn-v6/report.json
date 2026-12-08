@@ -1,0 +1,131 @@
+{
+  "source_sha256": "614940bae43de7520f5d7c8490d15594d1267d7308e3905b0061d0f81fdd9678",
+  "device": "cuda",
+  "parameters": 72033,
+  "rows": {
+    "train": 93312,
+    "valid": 11842,
+    "test": 11972
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train": {
+        "loss": 0.15652228438863391,
+        "accuracy_at_0_5": 0.9436728395061729,
+        "rows": 93312
+      },
+      "valid": {
+        "loss": 0.12081697307820326,
+        "accuracy_at_0_5": 0.9682486066542814,
+        "rows": 11842
+      }
+    },
+    {
+      "epoch": 2,
+      "train": {
+        "loss": 0.021232272784811556,
+        "accuracy_at_0_5": 0.9937842935528121,
+        "rows": 93312
+      },
+      "valid": {
+        "loss": 0.02787676067131855,
+        "accuracy_at_0_5": 0.9931599391994596,
+        "rows": 11842
+      }
+    },
+    {
+      "epoch": 3,
+      "train": {
+        "loss": 0.004740663385945293,
+        "accuracy_at_0_5": 0.9987461419753086,
+        "rows": 93312
+      },
+      "valid": {
+        "loss": 0.01184498247469041,
+        "accuracy_at_0_5": 0.996622192197264,
+        "rows": 11842
+      }
+    }
+  ],
+  "test_by_group": {
+    "standard": {
+      "count": 5974,
+      "mean_score": 0.9979345324470443,
+      "median_score": 0.9997469782829285,
+      "predicted_plausible_at_0_5": 5971,
+      "predicted_plausible_rate": 0.9994978239035822
+    },
+    "synthetic:invalid_macro": {
+      "count": 1017,
+      "mean_score": 7.689100747886332e-06,
+      "median_score": 4.7218154008987767e-07,
+      "predicted_plausible_at_0_5": 0,
+      "predicted_plausible_rate": 0.0
+    },
+    "synthetic:repeated_version": {
+      "count": 1016,
+      "mean_score": 1.1462751929566215e-05,
+      "median_score": 2.576245208274486e-07,
+      "predicted_plausible_at_0_5": 0,
+      "predicted_plausible_rate": 0.0
+    },
+    "synthetic:invalid_ip": {
+      "count": 962,
+      "mean_score": 3.570204473417457e-05,
+      "median_score": 3.820788151642773e-06,
+      "predicted_plausible_at_0_5": 0,
+      "predicted_plausible_rate": 0.0
+    },
+    "synthetic:merged_terms": {
+      "count": 919,
+      "mean_score": 0.011905082782539284,
+      "median_score": 1.538271681056358e-05,
+      "predicted_plausible_at_0_5": 9,
+      "predicted_plausible_rate": 0.009793253536452665
+    },
+    "synthetic:wrong_version": {
+      "count": 1079,
+      "mean_score": 0.00019867859247525927,
+      "median_score": 0.000109052263724152,
+      "predicted_plausible_at_0_5": 0,
+      "predicted_plausible_rate": 0.0
+    },
+    "synthetic:unknown_term": {
+      "count": 993,
+      "mean_score": 5.264980726166733e-06,
+      "median_score": 1.7911624183852837e-07,
+      "predicted_plausible_at_0_5": 0,
+      "predicted_plausible_rate": 0.0
+    },
+    "macro": {
+      "count": 12,
+      "mean_score": 0.9960053811470667,
+      "median_score": 0.9973766803741455,
+      "predicted_plausible_at_0_5": 12,
+      "predicted_plausible_rate": 1.0
+    },
+    "observed:SYNTAX_INVALID": {
+      "count": 728,
+      "mean_score": 0.7326270136671791,
+      "median_score": 0.9976454377174377,
+      "predicted_plausible_at_0_5": 538,
+      "predicted_plausible_rate": 0.739010989010989
+    },
+    "observed:SOURCE_MIXED": {
+      "count": 438,
+      "mean_score": 0.9435408335875748,
+      "median_score": 0.9976959824562073,
+      "predicted_plausible_at_0_5": 417,
+      "predicted_plausible_rate": 0.952054794520548
+    },
+    "observed:GRAMMAR_VALID_EXTENDED": {
+      "count": 26,
+      "mean_score": 0.8711607120677717,
+      "median_score": 0.9992755055427551,
+      "predicted_plausible_at_0_5": 23,
+      "predicted_plausible_rate": 0.8846153846153846
+    }
+  },
+  "scope": "SPF syntax-shape plausibility from raw text; synthetic training negatives. No domain benign/malicious labels."
+}

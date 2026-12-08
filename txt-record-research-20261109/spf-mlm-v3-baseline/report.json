@@ -1,0 +1,60 @@
+{
+  "data_sha256": "fd7fd82d52636d407fb0fd0772ea4c59fda9828104a4634c6f11134cc52f2541",
+  "device": "cuda",
+  "rows": {
+    "train": 47601,
+    "valid": 6044,
+    "test": 6110
+  },
+  "vocab_size": 41,
+  "parameters": 163625,
+  "balance": false,
+  "history": [
+    {
+      "epoch": 1,
+      "train": {
+        "loss": 0.9950323355980653,
+        "accuracy": 0.7035864037826747,
+        "tokens": 67254
+      },
+      "valid": {
+        "loss": 0.8322459967509538,
+        "accuracy": 0.7179621848739496,
+        "tokens": 9520
+      }
+    },
+    {
+      "epoch": 2,
+      "train": {
+        "loss": 0.5121271420375741,
+        "accuracy": 0.8335194200050615,
+        "tokens": 67173
+      },
+      "valid": {
+        "loss": 0.7501211485504603,
+        "accuracy": 0.7498949579831933,
+        "tokens": 9520
+      }
+    },
+    {
+      "epoch": 3,
+      "train": {
+        "loss": 0.4693215055004228,
+        "accuracy": 0.8457324536525659,
+        "tokens": 66994
+      },
+      "valid": {
+        "loss": 0.7149449736192948,
+        "accuracy": 0.7445378151260504,
+        "tokens": 9520
+      }
+    }
+  ],
+  "test": {
+    "loss": 0.7754328473139618,
+    "accuracy": 0.7200790267235104,
+    "tokens": 9617
+  },
+  "majority_token_baseline": 0.183943415093684,
+  "note": "Masked normalized SPF mechanism recovery; no benign/malicious ground truth."
+}

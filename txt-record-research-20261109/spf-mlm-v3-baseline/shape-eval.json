@@ -1,0 +1,122 @@
+{
+  "new_shape": {
+    "correct": 6925,
+    "count": 9617,
+    "accuracy": 0.7200790267235104
+  },
+  "token:-all": {
+    "correct": 33,
+    "count": 493,
+    "accuracy": 0.06693711967545639
+  },
+  "token:v=spf1": {
+    "correct": 2838,
+    "count": 2838,
+    "accuracy": 1.0
+  },
+  "token:mx": {
+    "correct": 345,
+    "count": 533,
+    "accuracy": 0.6472795497185742
+  },
+  "token:include:<domain>": {
+    "correct": 463,
+    "count": 999,
+    "accuracy": 0.46346346346346345
+  },
+  "token:+include:<domain>": {
+    "correct": 8,
+    "count": 187,
+    "accuracy": 0.0427807486631016
+  },
+  "token:+a": {
+    "correct": 330,
+    "count": 415,
+    "accuracy": 0.7951807228915663
+  },
+  "token:+mx": {
+    "correct": 405,
+    "count": 468,
+    "accuracy": 0.8653846153846154
+  },
+  "token:a:<domain>": {
+    "correct": 36,
+    "count": 197,
+    "accuracy": 0.18274111675126903
+  },
+  "token:~all": {
+    "correct": 647,
+    "count": 730,
+    "accuracy": 0.8863013698630137
+  },
+  "token:ip4:<ip>": {
+    "correct": 994,
+    "count": 1464,
+    "accuracy": 0.6789617486338798
+  },
+  "token:+ip4:<ip>": {
+    "correct": 519,
+    "count": 699,
+    "accuracy": 0.7424892703862661
+  },
+  "token:<other>": {
+    "correct": 1,
+    "count": 39,
+    "accuracy": 0.02564102564102564
+  },
+  "token:a": {
+    "correct": 303,
+    "count": 378,
+    "accuracy": 0.8015873015873016
+  },
+  "token:ip6:<ip>": {
+    "correct": 0,
+    "count": 41,
+    "accuracy": 0.0
+  },
+  "token:mx:<domain>": {
+    "correct": 0,
+    "count": 25,
+    "accuracy": 0.0
+  },
+  "token:?all": {
+    "correct": 0,
+    "count": 51,
+    "accuracy": 0.0
+  },
+  "token:+a:<domain>": {
+    "correct": 3,
+    "count": 34,
+    "accuracy": 0.08823529411764706
+  },
+  "token:exists:<domain>": {
+    "correct": 0,
+    "count": 4,
+    "accuracy": 0.0
+  },
+  "token:ptr": {
+    "correct": 0,
+    "count": 13,
+    "accuracy": 0.0
+  },
+  "token:+ip6:<ip>": {
+    "correct": 0,
+    "count": 3,
+    "accuracy": 0.0
+  },
+  "token:redirect=<domain>": {
+    "correct": 0,
+    "count": 3,
+    "accuracy": 0.0
+  },
+  "token:ptr:<domain>": {
+    "correct": 0,
+    "count": 2,
+    "accuracy": 0.0
+  },
+  "token:+mx:<domain>": {
+    "correct": 0,
+    "count": 1,
+    "accuracy": 0.0
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "seen_shape": {
+    "correct": 6687,
+    "count": 7826,
+    "accuracy": 0.8544594939943777
+  },
+  "token:v=spf1": {
+    "correct": 3065,
+    "count": 3066,
+    "accuracy": 0.9996738421395955
+  },
+  "token:include:<domain>": {
+    "correct": 779,
+    "count": 1147,
+    "accuracy": 0.6791630340017437
+  },
+  "token:-all": {
+    "correct": 29,
+    "count": 293,
+    "accuracy": 0.09897610921501707
+  },
+  "token:~all": {
+    "correct": 877,
+    "count": 884,
+    "accuracy": 0.9920814479638009
+  },
+  "token:a": {
+    "correct": 224,
+    "count": 278,
+    "accuracy": 0.8057553956834532
+  },
+  "token:ip6:<ip>": {
+    "correct": 4,
+    "count": 37,
+    "accuracy": 0.10810810810810811
+  },
+  "token:+a": {
+    "correct": 425,
+    "count": 474,
+    "accuracy": 0.8966244725738397
+  },
+  "token:a:<domain>": {
+    "correct": 51,
+    "count": 124,
+    "accuracy": 0.4112903225806452
+  },
+  "new_shape": {
+    "correct": 619,
+    "count": 927,
+    "accuracy": 0.6677454153182308
+  },
+  "token:+mx": {
+    "correct": 412,
+    "count": 453,
+    "accuracy": 0.9094922737306843
+  },
+  "token:+ip4:<ip>": {
+    "correct": 419,
+    "count": 489,
+    "accuracy": 0.8568507157464212
+  },
+  "token:mx": {
+    "correct": 264,
+    "count": 344,
+    "accuracy": 0.7674418604651163
+  },
+  "token:ip4:<ip>": {
+    "correct": 637,
+    "count": 869,
+    "accuracy": 0.7330264672036824
+  },
+  "token:redirect=<domain>": {
+    "correct": 5,
+    "count": 12,
+    "accuracy": 0.4166666666666667
+  },
+  "token:+a:<domain>": {
+    "correct": 91,
+    "count": 106,
+    "accuracy": 0.8584905660377359
+  },
+  "token:?all": {
+    "correct": 0,
+    "count": 35,
+    "accuracy": 0.0
+  },
+  "token:+include:<domain>": {
+    "correct": 12,
+    "count": 77,
+    "accuracy": 0.15584415584415584
+  },
+  "token:<other>": {
+    "correct": 10,
+    "count": 31,
+    "accuracy": 0.3225806451612903
+  },
+  "token:mx:<domain>": {
+    "correct": 2,
+    "count": 15,
+    "accuracy": 0.13333333333333333
+  },
+  "token:ptr:<domain>": {
+    "correct": 0,
+    "count": 3,
+    "accuracy": 0.0
+  },
+  "token:exists:<domain>": {
+    "correct": 0,
+    "count": 2,
+    "accuracy": 0.0
+  },
+  "token:+ip6:<ip>": {
+    "correct": 0,
+    "count": 3,
+    "accuracy": 0.0
+  },
+  "token:include": {
+    "correct": 0,
+    "count": 1,
+    "accuracy": 0.0
+  },
+  "token:ptr": {
+    "correct": 0,
+    "count": 8,
+    "accuracy": 0.0
+  },
+  "token:+ptr": {
+    "correct": 0,
+    "count": 1,
+    "accuracy": 0.0
+  },
+  "token:+all": {
+    "correct": 0,
+    "count": 1,
+    "accuracy": 0.0
+  }
+}

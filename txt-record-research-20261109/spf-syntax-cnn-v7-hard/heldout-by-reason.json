@@ -1,0 +1,78 @@
+{
+  "by_reason": {
+    "mechanism_domain": {
+      "false_accepts": 2,
+      "count": 11
+    },
+    "unknown_or_malformed_term": {
+      "false_accepts": 1,
+      "count": 46
+    },
+    "ip_network": {
+      "false_accepts": 3,
+      "count": 9
+    },
+    "repeated_version": {
+      "false_accepts": 0,
+      "count": 6
+    },
+    "modifier_domain": {
+      "false_accepts": 0,
+      "count": 1
+    },
+    "a_mx_domain": {
+      "false_accepts": 2,
+      "count": 2
+    }
+  },
+  "misses": [
+    {
+      "domain": "jerryhuntsupercenterofsalisbury.com",
+      "reason": "mechanism_domain",
+      "score": 0.7224067449569702,
+      "txt": "v=spf1 a mx include:motosnap.com, include:sendgrid.net -all"
+    },
+    {
+      "domain": "hclteche.com",
+      "reason": "mechanism_domain",
+      "score": 0.9994818568229675,
+      "txt": "v=spf1 include:_spf.google.com; include:_spf.mx.cloudflare.net ~all"
+    },
+    {
+      "domain": "dijkmanboekhouding.nl",
+      "reason": "unknown_or_malformed_term",
+      "score": 0.9820103049278259,
+      "txt": "v=spf1 include:spf.dds.nl ~al"
+    },
+    {
+      "domain": "cooroypestcontrol.com",
+      "reason": "ip_network",
+      "score": 0.9940890073776245,
+      "txt": "v=spf1 ip4:116.90.54.8 +a +mx +ip4:182.16.0.158.223 +include:spf.protection.outlook.com -all"
+    },
+    {
+      "domain": "nagelstudio-sija.nl",
+      "reason": "ip_network",
+      "score": 0.9911280870437622,
+      "txt": "v=spf1 ip4:149.2100.175.179 ip4:88.198.205.237 ip4:45.82.189.110 ip6:2a01:7c8:aab5:29c:5054:ff:feb8:b6d7/64 ip6:2a01:4f8:c0c:b95b::/64 ~all"
+    },
+    {
+      "domain": "warrandytemtb.com.au",
+      "reason": "ip_network",
+      "score": 0.697216808795929,
+      "txt": "v=spf1 +ip4:66.102.132.230 +ip4:69.90.66.130 +ip4:69.172.239.140 +ip4:192.254.116.5 +include:sendgrid.net +ip4:192.252.156.344 -a +mx +include:spf.servername.online ~all"
+    },
+    {
+      "domain": "heresite.nl",
+      "reason": "a_mx_domain",
+      "score": 0.6514857411384583,
+      "txt": "v=spf1 a:include:spf.flexfilter.nl; a mx ~all"
+    },
+    {
+      "domain": "soloto.com",
+      "reason": "a_mx_domain",
+      "score": 0.5515618920326233,
+      "txt": "v=spf1 mx a:webmail ip4:103.112.152.29 ~all"
+    }
+  ]
+}

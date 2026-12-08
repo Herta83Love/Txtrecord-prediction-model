@@ -1,0 +1,228 @@
+{
+  "source_sha256": "1491db9b3d9f96b0056be8fadd34eb1bd1e96d9b8044d57d29c9d2c3269d5102",
+  "base_model_sha256": "57959ee492f226a2ce42dac88f29f28b6bf8aa1ec6a8079b730d246053e99207",
+  "model_sha256": "67c3d5ef68a212372fab281a9b7a158ae0be296292f95a6e189020a240f2a254",
+  "safe_train_rows": 248895,
+  "fit_rows": 166560,
+  "valid_rows": 19579,
+  "test_rows": 19629,
+  "chosen_epoch": 3,
+  "history": [
+    {
+      "epoch": 1,
+      "train": {
+        "loss": 0.06113486605895993,
+        "family_accuracy": 0.9999939961575408,
+        "format_accuracy_at_0_5": 0.9805715658021134,
+        "rows": 166560
+      },
+      "valid": {
+        "accepted_correct": 18942,
+        "accepted_total": 19108,
+        "rejected_correct": 417,
+        "rejected_total": 471,
+        "balanced_accuracy": 0.9383314288609567,
+        "overall_accuracy": 0.988763471065938
+      }
+    },
+    {
+      "epoch": 2,
+      "train": {
+        "loss": 0.05376826439664331,
+        "family_accuracy": 1.0,
+        "format_accuracy_at_0_5": 0.9831472142170989,
+        "rows": 166560
+      },
+      "valid": {
+        "accepted_correct": 18986,
+        "accepted_total": 19108,
+        "rejected_correct": 415,
+        "rejected_total": 471,
+        "balanced_accuracy": 0.937359636830229,
+        "overall_accuracy": 0.9909086265897135
+      }
+    },
+    {
+      "epoch": 3,
+      "train": {
+        "loss": 0.048314679426341295,
+        "family_accuracy": 1.0,
+        "format_accuracy_at_0_5": 0.9853746397694525,
+        "rows": 166560
+      },
+      "valid": {
+        "accepted_correct": 19028,
+        "accepted_total": 19108,
+        "rejected_correct": 412,
+        "rejected_total": 471,
+        "balanced_accuracy": 0.935273939573336,
+        "overall_accuracy": 0.9929005567189335
+      }
+    }
+  ],
+  "baseline_valid": {
+    "accepted_correct": 19021,
+    "accepted_total": 19108,
+    "rejected_correct": 401,
+    "rejected_total": 471,
+    "balanced_accuracy": 0.9234134878422662,
+    "overall_accuracy": 0.9919812043516012
+  },
+  "chosen_valid": {
+    "accepted_correct": 19028,
+    "accepted_total": 19108,
+    "rejected_correct": 412,
+    "rejected_total": 471,
+    "balanced_accuracy": 0.935273939573336,
+    "overall_accuracy": 0.9929005567189335
+  },
+  "baseline_test": {
+    "accepted_correct": 19040,
+    "accepted_total": 19137,
+    "rejected_correct": 426,
+    "rejected_total": 492,
+    "balanced_accuracy": 0.9303924717409895,
+    "overall_accuracy": 0.9916959600590962
+  },
+  "chosen_test": {
+    "accepted_correct": 19053,
+    "accepted_total": 19137,
+    "rejected_correct": 433,
+    "rejected_total": 492,
+    "balanced_accuracy": 0.937845949042654,
+    "overall_accuracy": 0.9927148606653421
+  },
+  "baseline_test_by_family": {
+    "DMARC|candidate": {
+      "rows": 5000,
+      "family_correct": 5000,
+      "format_correct": 4965,
+      "family_accuracy": 1.0,
+      "format_accuracy": 0.993
+    },
+    "SPF|candidate": {
+      "rows": 5000,
+      "family_correct": 5000,
+      "format_correct": 4954,
+      "family_accuracy": 1.0,
+      "format_accuracy": 0.9908
+    },
+    "DKIM|candidate": {
+      "rows": 5000,
+      "family_correct": 5000,
+      "format_correct": 4985,
+      "family_accuracy": 1.0,
+      "format_accuracy": 0.997
+    },
+    "OWNERSHIP|candidate": {
+      "rows": 4137,
+      "family_correct": 4137,
+      "format_correct": 4136,
+      "family_accuracy": 1.0,
+      "format_accuracy": 0.9997582789460963
+    },
+    "DKIM|rejected": {
+      "rows": 85,
+      "family_correct": 85,
+      "format_correct": 76,
+      "family_accuracy": 1.0,
+      "format_accuracy": 0.8941176470588236
+    },
+    "DMARC|rejected": {
+      "rows": 315,
+      "family_correct": 315,
+      "format_correct": 290,
+      "family_accuracy": 1.0,
+      "format_accuracy": 0.9206349206349206
+    },
+    "SPF|rejected": {
+      "rows": 87,
+      "family_correct": 87,
+      "format_correct": 60,
+      "family_accuracy": 1.0,
+      "format_accuracy": 0.6896551724137931
+    },
+    "OWNERSHIP|rejected": {
+      "rows": 5,
+      "family_correct": 5,
+      "format_correct": 0,
+      "family_accuracy": 1.0,
+      "format_accuracy": 0.0
+    }
+  },
+  "chosen_test_by_family": {
+    "DMARC|candidate": {
+      "rows": 5000,
+      "family_correct": 5000,
+      "format_correct": 4959,
+      "family_accuracy": 1.0,
+      "format_accuracy": 0.9918
+    },
+    "SPF|candidate": {
+      "rows": 5000,
+      "family_correct": 5000,
+      "format_correct": 4974,
+      "family_accuracy": 1.0,
+      "format_accuracy": 0.9948
+    },
+    "DKIM|candidate": {
+      "rows": 5000,
+      "family_correct": 5000,
+      "format_correct": 4984,
+      "family_accuracy": 1.0,
+      "format_accuracy": 0.9968
+    },
+    "OWNERSHIP|candidate": {
+      "rows": 4137,
+      "family_correct": 4137,
+      "format_correct": 4136,
+      "family_accuracy": 1.0,
+      "format_accuracy": 0.9997582789460963
+    },
+    "DKIM|rejected": {
+      "rows": 85,
+      "family_correct": 85,
+      "format_correct": 79,
+      "family_accuracy": 1.0,
+      "format_accuracy": 0.9294117647058824
+    },
+    "DMARC|rejected": {
+      "rows": 315,
+      "family_correct": 315,
+      "format_correct": 294,
+      "family_accuracy": 1.0,
+      "format_accuracy": 0.9333333333333333
+    },
+    "SPF|rejected": {
+      "rows": 87,
+      "family_correct": 87,
+      "format_correct": 59,
+      "family_accuracy": 1.0,
+      "format_accuracy": 0.6781609195402298
+    },
+    "OWNERSHIP|rejected": {
+      "rows": 5,
+      "family_correct": 5,
+      "format_correct": 1,
+      "family_accuracy": 1.0,
+      "format_accuracy": 0.2
+    }
+  },
+  "baseline_real": {
+    "SPF|rejected|correct": 1,
+    "SPF|rejected|total": 1,
+    "SPF|candidate|correct": 64,
+    "SPF|candidate|total": 68,
+    "DMARC|candidate|correct": 13,
+    "DMARC|candidate|total": 18
+  },
+  "chosen_real": {
+    "SPF|rejected|correct": 1,
+    "SPF|rejected|total": 1,
+    "SPF|candidate|correct": 65,
+    "SPF|candidate|total": 68,
+    "DMARC|candidate|correct": 13,
+    "DMARC|candidate|total": 18
+  },
+  "scope": "Parser-derived format labels; held-out and real values excluded by normalized domain and content hash."
+}
