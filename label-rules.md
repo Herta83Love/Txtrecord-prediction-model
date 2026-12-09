@@ -233,3 +233,14 @@
 說明文字、不確定是不是驗證紀錄的，不標。不新增別種驗證。
 
 這次 20261204 是類SPF 6,624、類DKIM 205、類DMARC 426、類OWNERSHIP 1,997。20261201 是類SPF 1,889、類DKIM 59、類DMARC 88、類OWNERSHIP 384。
+
+### 網域驗證與網站驗證
+
+2026-12-09（Asia/Taipei）。只看兩批 `未知/鍵=值`。先做 `family_of`，去掉首尾空白和一層雙引號，再看第一個 `=` 左邊的鍵名。
+
+- 鍵名含 `domain-verification` 或 `domain_verification`，大小寫不拘：`網域驗證/網域驗證`。
+- 鍵名含 `site-verification`、`site_verification`、`website-verification` 或 `site-validation`，大小寫不拘：`網站驗證/網站驗證`。
+
+對不上的留在 `未知/鍵=值`。鍵名沒有這些字樣的不搬，例如 `miro-verification`、`godaddyverification`、`have-i-been-pwned-verification`、`duo_sso_verification`、`docker-verification`、`loaderio`、`d365mktkey`、`k`。已在具名系項裡的不重標。
+
+這次 20261204 是網域驗證 32,547、網站驗證 11,614，留下 63,200。20261201 是網域驗證 9,903、網站驗證 3,638，留下 19,441。
