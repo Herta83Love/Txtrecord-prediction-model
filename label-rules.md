@@ -259,3 +259,13 @@
 - 剩下的是 `未知/看不出用途`。
 
 這次 20261204 是公鑰 1,962、驗證 29,581、郵件 6,125、具名服務 15,073、看不出用途 10,459。20261201 是公鑰 411、驗證 10,086、郵件 1,574、具名服務 4,295、看不出用途 3,075。
+
+### 冒號鍵的類驗證
+
+2026-12-09（Asia/Taipei）。只看兩批 `未知/鍵:值`。先做 `family_of`，去掉首尾空白和一層雙引號，再看第一個 `:` 左邊的鍵名。
+
+鍵名含 `verification`、`verify`、`validation` 或 `validate`，大小寫不拘，而且不含 `domain-verification`、`domain_verification`、`site-verification`、`site_verification`、`website-verification`、`site-validation`，`final_label` 是 `驗證/類驗證`。
+
+沒有這些字樣的不搬，例如 `region`、`Error`、`__URL_REDIRECT_URI`、`Contact`、`openpgp4fpr`。完整的 `v=DKIM1` 而且帶金鑰的留在原地。冒號寫法的 OWNERSHIP 也留在原地。
+
+這次 20261204 是 1,124。20261201 是 455。
