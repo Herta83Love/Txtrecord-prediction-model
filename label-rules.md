@@ -244,3 +244,18 @@
 對不上的留在 `未知/鍵=值`。鍵名沒有這些字樣的不搬，例如 `miro-verification`、`godaddyverification`、`have-i-been-pwned-verification`、`duo_sso_verification`、`docker-verification`、`loaderio`、`d365mktkey`、`k`。已在具名系項裡的不重標。
 
 這次 20261204 是網域驗證 32,547、網站驗證 11,614，留下 63,200。20261201 是網域驗證 9,903、網站驗證 3,638，留下 19,441。
+
+### 未知鍵值剩下的五組
+
+2026-12-09（Asia/Taipei）。只看兩批當時還留在 `未知/鍵=值` 的列。先做 `family_of`，去掉首尾空白和一層雙引號，再把第一個 `=` 分成鍵名和值。一列只進一組。搬完 `未知/鍵=值` 是 0。
+
+值若是公鑰，`final_label` 是 `公鑰/公鑰`。公鑰指值含 `k=rsa`、去掉空白後以 `rsa;` 或 `rsa ;` 開頭，或值裡有 RSA 公鑰的固定編碼開頭。私鑰 PEM 不算公鑰，不放進這組。規則不寫鑰文本，也不寫那段編碼。
+
+其餘沿用已分好的鍵名順序，不新增廠商：
+
+- 鍵名含 verification、verify、validation、validate、ownership、challenge、certification、dcv、dvc，或字尾是 `-check`：`驗證/驗證`。
+- 鍵名含 mail、email、smtp、dkim、dmarc、spf、domainkey、amazonses、abuse-report、sending_domain、security_contact，或鍵名是 `mx`、`tmes`：`郵件/郵件`。
+- 鍵名對上既有具名服務才進 `具名服務/具名服務`：`d365`、`quovadis`、`fah-claim`、`caa`、`intacct-`、`redirhub`、`loaderio`、`nameshift`、`cryptomus`、`heleket`、`probely`、`probe.ly`、`ibmid`、`intersight`、`seobility`、`cloudhealth`、`visa`、`netlock`、`infoblox`、`unbounce`、`citrix.`、`pardot` 加數字、`d-trust`、`globalsign`、`sitelock`、`cloudflare`、`cerner-`、`elevenlabs`、`zoom`、`flywheel`、`iijid`、`soverin`、`whimsical`、`growsurf`、`certeurope`、`zerothreat`、`jumpdesktop`、`webaccel`、`axway-`、`pktriot`、`forti-`、`traction-guest`、`kaboozt-`、`adex-`、`directfedauthurl`、`oneidp`、`invoiless`、`aeyescan-`、`epik-`、`turingsign`、註冊用的 `enroll` 或 `osiagentregurl`、`validity-`、`ssl`、`did`、`asv_`、`asv-`。大小寫不拘。
+- 剩下的是 `未知/看不出用途`。
+
+這次 20261204 是公鑰 1,962、驗證 29,581、郵件 6,125、具名服務 15,073、看不出用途 10,459。20261201 是公鑰 411、驗證 10,086、郵件 1,574、具名服務 4,295、看不出用途 3,075。
