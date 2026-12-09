@@ -213,3 +213,23 @@
 ### 分批
 
 每個系項按 20 萬筆拆成 labels-0001.tsv 起跳，含表頭，不滿也用這個檔名。
+
+### 類郵件驗證
+
+2026-12-09（Asia/Taipei）兩批都把語法不完整、但看得出是郵件驗證的列放進 `郵件驗證/`。`final_label` 用 `郵件驗證/類SPF`、`郵件驗證/類DKIM`、`郵件驗證/類DMARC`、`郵件驗證/類OWNERSHIP`。
+
+合法的不要動。清理後以 `v=spf1`、`v=dkim1`、`v=dmarc1` 開頭，而且後面緊接結尾、空白或分號，才是合法 SPF、DKIM、DMARC。OWNERSHIP 是以 `google-site-verification=`、`ms=`、`apple-domain-verification=`、`facebook-domain-verification=`、`atlassian-domain-verification=`、`keybase-site-verification=` 開頭。比對不分大小寫。
+
+完整的 `v=DKIM1`，而且 `p=` 後面帶金鑰的，留在原處。私鑰外洩不要改。以 `spf2.0` 開頭的留在原處。
+
+類SPF：看得到獨立的 `spf1`，但不是合法 SPF。少了 `v=`、多了引號、或和別的紀錄黏在一起，都算。
+
+類DKIM：看得到 `dkim1`，或 `_domainkey` 的 DKIM 寫法，但不是合法 DKIM，也不是上面那種完整金鑰。
+
+類DMARC：看得到 `dmarc1`，同時有 `v=`、`p=` 的 none、quarantine、reject，或 `_dmarc`，但不是合法 DMARC。
+
+類OWNERSHIP：上面那些鍵還在，只是多了引號、空白，或黏在別的紀錄上，沒有從開頭接等號。冒號和連字號前綴不算。`ms=` 只收後面接 `ms` 和數字的寫法。
+
+說明文字、不確定是不是驗證紀錄的，不標。不新增別種驗證。
+
+這次 20261204 是類SPF 6,624、類DKIM 205、類DMARC 426、類OWNERSHIP 1,997。20261201 是類SPF 1,889、類DKIM 59、類DMARC 88、類OWNERSHIP 384。
