@@ -260,11 +260,14 @@
 - 整筆 `krystal-domain-verification`。
 - 以 `mailer.domain.verification` 開頭。
 - 整筆 `cloudhosting-domain-verification`。
+- 整筆 `google-domain-verification`。其他以 `google-` 開頭、名稱不是 domain-verification 的不收。
 - 名稱含 `domain-verification`、`domain_verification` 或 `domainverification`。後面可以是空的，也可以接驗證值。這次掃到的名稱還有 `webexdomainverification`、`facebook-domain-verification`、`facebookdomainverification`、`hostinger-domain-verification`、`hostingerdomainverification`、`apple-domain-verification`、`globalsign-domain-verification`、`globalsigndomainverification`、`2globalsign-domain-verification`、`validity-domain-verification`、`d4sign-domain-verification`、`2checkout-domain-verification`、`public-ca-domain-verification`、`flywheel-domain-verification`、`atlassian-domain-verification`，以及整筆就是這三種寫法、或別的前綴接這三種寫法。
 
-不收、留在亂碼：`_domainkey`、`pardot_`、`HARICA-`、`fastly-`、`OSSRH-`、`gpaas-`、`bsi` 加數字、整筆 `notokenfound`、整筆 `test`、`google-site-verification`、`mentimeter-`、`notion_`、`tailscale-`、`mailruverify`、`verify_`、整筆 `pax8validate`、`ppkey-`、`iprota_`、`google-`。20261204 有 1 筆整筆 `google-domain-verification`，留在亂碼。
+不收、留在亂碼：`_domainkey`、`pardot_`、`HARICA-`、`fastly-`、`OSSRH-`、`gpaas-`、`bsi` 加數字、整筆 `notokenfound`、整筆 `test`、`google-site-verification`、`mentimeter-`、`notion_`、`tailscale-`、`mailruverify`、`verify_`、整筆 `pax8validate`、`ppkey-`、`iprota_`、`google-`。整筆 `google-domain-verification` 已改收。其他以 `google-` 開頭、名稱不是 domain-verification 的仍留在亂碼。
 
 這次 20261204 是 1,981，亂碼留下 50,777。其中含 `cn-verify` 768、`ciscocidomainverification=` 477、整筆 `krystal-domain-verification` 120、`mailer.domain.verification` 104、整筆 `cloudhosting-domain-verification` 30，名稱含那三種寫法而還沒被上面五行收走的 482。20261201 是 597，亂碼留下 10,474。同一順序是 82、151、19、93、5，另外 247。
+
+接著補上整筆 `google-domain-verification`。20261204 是 1，亂碼留下 50,776。20261201 是 0，亂碼仍是 10,474。
 
 
 
