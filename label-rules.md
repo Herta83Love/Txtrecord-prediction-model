@@ -315,3 +315,13 @@
 別的 TXT 不收。
 
 這次 20261204 是 1,740，亂碼留下 59,471。20261201 是 87，亂碼留下 12,174。
+
+### wildcard-placeholder
+
+2026-12-11（Asia/Taipei）。只看兩批 `未知/亂碼`。先做 `family_of`，去掉首尾空白和一層雙引號。
+
+整筆正好是 `wildcard-placeholder`，`final_label` 是 `wildcard-placeholder/wildcard-placeholder`。這是整筆固定字。主機多半是 Atlassian 雲端站名，同一主機上還有一筆 Atlassian 的 SPF。不把它寫成驗證，也不另給用途。
+
+別的寫法不收。句子裡的 placeholder、`ssl=wildcard`、主機名裡帶 wildcard 的，都留在原地。
+
+這次 20261204 是 3,661，亂碼留下 55,810。20261201 是 572，亂碼留下 11,602。
