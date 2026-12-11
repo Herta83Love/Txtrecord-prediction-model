@@ -226,6 +226,8 @@
 
 類DKIM：看得到 `dkim1`，或 `_domainkey` 的 DKIM 寫法，但不是合法 DKIM，也不是上面那種完整金鑰。
 
+2026-12-11（Asia/Taipei）。只看兩批 `未知/亂碼`。先做 `family_of`，去掉首尾空白和一層雙引號。含 `_domainkey`、而且是選擇器名稱、沒有 `v=DKIM1` 的，也是 `郵件驗證/類DKIM`。20261204 是 759，20261201 是 167。
+
 類DMARC：看得到 `dmarc1`，同時有 `v=`、`p=` 的 none、quarantine、reject，或 `_dmarc`，但不是合法 DMARC。
 
 類OWNERSHIP：上面那些鍵還在，只是多了引號、空白，或黏在別的紀錄上，沒有從開頭接等號。冒號和連字號前綴不算。`ms=` 只收後面接 `ms` 和數字的寫法。
@@ -263,11 +265,21 @@
 - 整筆 `google-domain-verification`。其他以 `google-` 開頭、名稱不是 domain-verification 的不收。
 - 名稱含 `domain-verification`、`domain_verification` 或 `domainverification`。後面可以是空的，也可以接驗證值。這次掃到的名稱還有 `webexdomainverification`、`facebook-domain-verification`、`facebookdomainverification`、`hostinger-domain-verification`、`hostingerdomainverification`、`apple-domain-verification`、`globalsign-domain-verification`、`globalsigndomainverification`、`2globalsign-domain-verification`、`validity-domain-verification`、`d4sign-domain-verification`、`2checkout-domain-verification`、`public-ca-domain-verification`、`flywheel-domain-verification`、`atlassian-domain-verification`，以及整筆就是這三種寫法、或別的前綴接這三種寫法。
 
-不收、留在亂碼：`_domainkey`、`pardot_`、`HARICA-`、`fastly-`、`OSSRH-`、`gpaas-`、`bsi` 加數字、整筆 `notokenfound`、整筆 `test`、`google-site-verification`、`mentimeter-`、`notion_`、`tailscale-`、`mailruverify`、`verify_`、整筆 `pax8validate`、`ppkey-`、`iprota_`、`google-`。整筆 `google-domain-verification` 已改收。其他以 `google-` 開頭、名稱不是 domain-verification 的仍留在亂碼。
+當時不收、留在亂碼：`_domainkey`、`pardot_`、`HARICA-`、`fastly-`、`OSSRH-`、`gpaas-`、`bsi` 加數字、整筆 `notokenfound`、整筆 `test`、`google-site-verification`、`mentimeter-`、`notion_`、`tailscale-`、`mailruverify`、`verify_`、整筆 `pax8validate`、`ppkey-`、`iprota_`、`google-`。其中 `_domainkey`、`pardot_`、`HARICA-`、`fastly-`、`google-site-verification` 後來改收。整筆 `google-domain-verification` 已改收。其他以 `google-` 開頭、名稱不是 domain-verification 的仍留在亂碼。
 
 這次 20261204 是 1,981，亂碼留下 50,777。其中含 `cn-verify` 768、`ciscocidomainverification=` 477、整筆 `krystal-domain-verification` 120、`mailer.domain.verification` 104、整筆 `cloudhosting-domain-verification` 30，名稱含那三種寫法而還沒被上面五行收走的 482。20261201 是 597，亂碼留下 10,474。同一順序是 82、151、19、93、5，另外 247。
 
 接著補上整筆 `google-domain-verification`。20261204 是 1，亂碼留下 50,776。20261201 是 0，亂碼仍是 10,474。
+
+2026-12-11（Asia/Taipei）。網站驗證再看兩批 `未知/亂碼`。先做 `family_of`，去掉首尾空白和一層雙引號。以 `google-site-verification` 開頭的也是 `網站驗證/網站驗證`。沒有等號的也收，含整筆只有名稱，以及值黏在名稱後面。20261204 是 80，20261201 是 31。
+
+2026-12-11（Asia/Taipei）。網域驗證再收三個前綴，大小寫不計，都是 `網域驗證/網域驗證`。
+
+- 以 `pardot_` 開頭。20261204 是 628，20261201 是 223。
+- 以 `HARICA-` 開頭。20261204 是 659，20261201 是 156。
+- 以 `fastly-` 開頭。20261204 是 360，20261201 是 302。
+
+選擇器名稱、這三個前綴，以及沒有等號的 `google-site-verification` 以外的不收。亂碼留下 20261204 是 48,290，20261201 是 9,595。
 
 
 
