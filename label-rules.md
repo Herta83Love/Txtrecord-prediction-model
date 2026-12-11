@@ -325,3 +325,13 @@
 別的寫法不收。句子裡的 placeholder、`ssl=wildcard`、主機名裡帶 wildcard 的，都留在原地。
 
 這次 20261204 是 3,661，亂碼留下 55,810。20261201 是 572，亂碼留下 11,602。
+
+### SendGrid
+
+2026-12-11（Asia/Taipei）。只看兩批 `未知/亂碼`。先做 `family_of`，去掉首尾空白和一層雙引號。
+
+整筆正好是 `i52uk89q4nfe1mpgqv5qsmsj3j.`，結尾的點留著，`final_label` 是 `SendGrid/SendGrid`。這是 SendGrid 自己公開 TXT 裡的這串固定字。不把它寫成驗證，也不命名文件沒寫的用途。
+
+少掉結尾點的、其他大小寫、旁邊的 SPF、`google-site-verification`、`mailru-verification`、小寫英數長度 26，都不收。
+
+這次 20261204 是 1,104，亂碼留下 54,706。20261201 是 92，亂碼留下 11,510。
