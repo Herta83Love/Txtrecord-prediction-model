@@ -251,6 +251,22 @@
 
 這次 20261204 是 949，亂碼留下 52,758。20261201 是 156，亂碼留下 11,071。20261201 另有 1 筆長度 79，留在亂碼。
 
+2026-12-11（Asia/Taipei）。只看兩批 `未知/亂碼`。先做 `family_of`，去掉首尾空白和一層雙引號。大小寫不計。
+
+名稱本身就是網域驗證或網域所有權驗證的，也是 `網域驗證/網域驗證`。這次收：
+
+- 含 `cn-verify`。
+- 以 `ciscocidomainverification=` 開頭。
+- 整筆 `krystal-domain-verification`。
+- 以 `mailer.domain.verification` 開頭。
+- 整筆 `cloudhosting-domain-verification`。
+- 名稱含 `domain-verification`、`domain_verification` 或 `domainverification`。後面可以是空的，也可以接驗證值。這次掃到的名稱還有 `webexdomainverification`、`facebook-domain-verification`、`facebookdomainverification`、`hostinger-domain-verification`、`hostingerdomainverification`、`apple-domain-verification`、`globalsign-domain-verification`、`globalsigndomainverification`、`2globalsign-domain-verification`、`validity-domain-verification`、`d4sign-domain-verification`、`2checkout-domain-verification`、`public-ca-domain-verification`、`flywheel-domain-verification`、`atlassian-domain-verification`，以及整筆就是這三種寫法、或別的前綴接這三種寫法。
+
+不收、留在亂碼：`_domainkey`、`pardot_`、`HARICA-`、`fastly-`、`OSSRH-`、`gpaas-`、`bsi` 加數字、整筆 `notokenfound`、整筆 `test`、`google-site-verification`、`mentimeter-`、`notion_`、`tailscale-`、`mailruverify`、`verify_`、整筆 `pax8validate`、`ppkey-`、`iprota_`、`google-`。20261204 有 1 筆整筆 `google-domain-verification`，留在亂碼。
+
+這次 20261204 是 1,981，亂碼留下 50,777。其中含 `cn-verify` 768、`ciscocidomainverification=` 477、整筆 `krystal-domain-verification` 120、`mailer.domain.verification` 104、整筆 `cloudhosting-domain-verification` 30，名稱含那三種寫法而還沒被上面五行收走的 482。20261201 是 597，亂碼留下 10,474。同一順序是 82、151、19、93、5，另外 247。
+
+
 
 ### 未知鍵值剩下的五組
 
