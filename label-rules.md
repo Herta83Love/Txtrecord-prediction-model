@@ -335,3 +335,13 @@
 少掉結尾點的、其他大小寫、旁邊的 SPF、`google-site-verification`、`mailru-verification`、小寫英數長度 26，都不收。
 
 這次 20261204 是 1,104，亂碼留下 54,706。20261201 是 92，亂碼留下 11,510。
+
+### 網域狀態字
+
+2026-12-11（Asia/Taipei）。只看兩批 `未知/亂碼`。先做 `family_of`，去掉首尾空白和一層雙引號。
+
+整筆正好是這 8 個之一，大小寫不計：`serverHold`、`clientHold`、`pendingDelete`、`RedemptionPeriod`、`inactive`、`Parked`、`active`、`OK`。`final_label` 是 `網域狀態字/網域狀態字`。
+
+前後有別的字、中間有空白、或這 8 個以外的狀態字，都不收。旁邊的句子也不收。
+
+這次 20261204 是 999，亂碼留下 53,707。20261201 是 283，亂碼留下 11,227。
