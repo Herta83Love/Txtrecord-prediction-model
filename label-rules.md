@@ -434,3 +434,16 @@
 要看得到 PowerShell 語法才收：`powershell` 或 `pwsh`、`-encodedcommand`、`Invoke-Expression`、`Invoke-WebRequest`、`DownloadString`（中間可以插反引號），或是 `$名稱=` 後面同一句裡有 `if (`。單獨一個 `$` 不算。已經收進自然語言的不重複收。
 
 這次 20261204 是 1，20261201 是 0。十六進位、8 碼十六進位、看不出用途都是 0。沒有對上 bash、cmd、python 或其他殼層的語法，所以沒有開那些系項。
+
+
+### 第二輪：較短的句子
+
+2026-12-15（Asia/Taipei）。只重掃還沒搬走的 `未知/句子`、`未知/十六進位`、`未知/8碼十六進位`、`未知/看不出用途`。已經在 `句子/自然語言` 或 `句子/powershell` 的不重做。
+
+`看不出用途` 先看等號右邊。右邊是一句話就收進 `句子/自然語言`，不必滿八個詞。至少四個詞、其中兩個是 the、a、of、to、and、for、from、this、that、your、our、is、are、was、in、on、with、not、my、we、you、it，或者整段以 `hello world` 開頭。`failover`、`y;`、`~;`、SPF 片段、分號標籤不收。
+
+這次 20261204 是 7，看不出用途留下 10,452。20261201 是 1，留下 3,074。
+
+指令再找 shebang，以及獨立成詞的 `bash`、`sh -c`、`cmd /c`、`cmd.exe`、`powershell`、`pwsh`、`python`、`perl`、`curl`、`wget`、`Invoke-`。嵌在別的字裡的不收。四個資料夾這次都是 0，沒有新開 bash、cmd、python。
+
+十六進位除了可印 ASCII，也用 UTF-16LE 解。解出來要是句子或指令才收。這次 UTF-16LE 解出的是沒有空白的字元碎片，不是句子，搬走 0。8 碼十六進位也是 0。
