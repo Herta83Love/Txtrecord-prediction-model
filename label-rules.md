@@ -383,3 +383,54 @@
 前後有別的字、中間有空白、或這 8 個以外的狀態字，都不收。旁邊的句子也不收。
 
 這次 20261204 是 999，亂碼留下 53,707。20261201 是 283，亂碼留下 11,227。
+
+
+### 句子裡看得懂的句子
+
+2026-12-15（Asia/Taipei）。只看兩批 `未知/句子`、`未知/十六進位`、`未知/8碼十六進位`、`未知/看不出用途`。先做 `family_of`，去掉首尾空白和一層雙引號。字與字之間的 `" "` 先換成一個空白。
+
+看得懂、而且不是指令的句子，`final_label` 是 `句子/自然語言`。十六進位只把整段偶數長度的十六進位解成 ASCII，每個字元都要可印；解出來仍要通過下面同一套句子規則。解不出文字的純十六進位不改標。對不上的列留在原地。私鑰標記的不收。
+
+整句對上才收，大小寫不計：
+
+- `this domain is expired at hostinger!`
+- `this domain is suspended by hostinger!`
+- `this domain is under verification hold by hostinger!`
+- `managed domain, please visit` 再接一個 http 或 https 網址
+- `listed by`、一個名稱、`see`、再接一個網址
+- 以 `list shut down` 或 `list shutdown` 開頭
+- `domain has expired (non-renewal)`
+- 以 `this domain name has been disabled due to` 開頭
+- 以 `this domain is expired` 開頭，而且有 `please contact` 或 `to renew`
+- 句中有 `query refused`，而且有 `see` 或 `for more information`
+- 以 `this domain`、`this domain name`、`this sitename` 或 `this site` 開頭，並且有 is、has、was、does、will、been、owned、hosted、send、sends、banned、suspended、reserved、disabled、property、uses 其中一個
+- 以 `blocked` 開頭，或句中有 `is blocked`、`has reputation`、`has good reputation`、`has bad reputation`、`has mailspike reputation`，或以 `spamrats ip addresses see` 開頭
+- 以 `your dns configuration needs immediate attention` 開頭
+- `this is not the … you are looking for`
+- 句中有 digicert，並且有 please send、verification 或 order
+- 以 `visit www.ibm.com` 開頭
+- `see` 一個網址，接著 `for information`
+- 以 `abuse reports should be directed` 開頭
+- `all abuse issues to … please`
+- 整句 `affiliate marketing has a new hero!`
+- 以 `these dns configurations may be readily employed` 開頭
+- 以 `all we ever see of stars` 開頭
+- 以 `every person has a right to` 開頭
+- `domain suspended by … please renew`
+- 十二個詞以內、而且是 `… is hosted by …`
+- 以 `if you are seeing this record` 開頭
+- 以 `please visit`、`please send`、`please contact`、`please renew`、`please add` 或 `please remove` 開頭，而且至少五個詞
+
+沒有對上上面整句、但仍然是一句話的，要同時滿足：至少八個詞、至少三個虛詞（the、a、of、to、and、for、this、that、your、our、is、are、was、were、has、have、been、in、on、with、not）、有 is、are、was、were、has、have、been 其中一個、有句號問號或驚嘆號、字母佔全句至少七成、沒有一個詞超過 12 個字母、沒有 `|` 或 `=`。
+
+直條紀錄、權杖、`Security code:`、`GlobalSign -` 這種不是句子的不收。
+
+這次從 `未知/句子` 搬進 `句子/自然語言`：20261204 是 30,452，句子留下 123,382。20261201 是 2,463，句子留下 2,260。十六進位、8 碼十六進位、看不出用途都是 0。
+
+### PowerShell
+
+同一天、同一批資料夾，同一套 `family_of`。`final_label` 是 `句子/powershell`。
+
+要看得到 PowerShell 語法才收：`powershell` 或 `pwsh`、`-encodedcommand`、`Invoke-Expression`、`Invoke-WebRequest`、`DownloadString`（中間可以插反引號），或是 `$名稱=` 後面同一句裡有 `if (`。單獨一個 `$` 不算。已經收進自然語言的不重複收。
+
+這次 20261204 是 1，20261201 是 0。十六進位、8 碼十六進位、看不出用途都是 0。沒有對上 bash、cmd、python 或其他殼層的語法，所以沒有開那些系項。
